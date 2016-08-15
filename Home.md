@@ -1,0 +1,3 @@
+## Welcome to Share - _Summation of thoughts from all over the world_<br><br>
+**Share** is a Ruby on Rails blogging platform where users can sign up and start posting on various topics. Features provided by the blogging platform are categorization, administrator control, moderator control and listing of posts and users and various other features. It is free for now and forever. <br><br>
+![Summation of thoughts from all over the world](https://github.com/AdiChat/Share/blob/master/Preview/preview.png)
