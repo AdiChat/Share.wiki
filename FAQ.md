@@ -1,0 +1,2 @@
+# How can I suggest a feature or report a bug? 
+  In order to suggest a feature, report a bug or to discuss anything regarding Share, first browse through open and closed issues. If you find a related issue, join the discussion otherwise, feel free to open an issue and I along with other contributors will be happy to assist you. :smile: 
